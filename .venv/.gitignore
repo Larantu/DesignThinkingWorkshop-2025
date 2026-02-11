@@ -1,8 +1,0 @@
-# Created by venv; see https://docs.python.org/3/library/venv.html
-.venv/
-tester.py
-*.tar
-.env
-src/__pycache__/
-examples/
-tester2.py

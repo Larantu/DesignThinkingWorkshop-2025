@@ -1,0 +1,9 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.venv/
+tester.py
+dockerfile
+.dockerignore
+.env
+src/__pycache__/
+examples/
+tester2.py
