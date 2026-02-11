@@ -1,0 +1,9 @@
+src/__pycache__/
+*.pyc
+tester.py
+.env
+test.py
+.venv/
+examples/
+tester2.py
+web interface/
