@@ -4,12 +4,12 @@ Paths:
 192.168.0.101:5000
 
 
-/                                                           check if server is running
+/                                                           Check if server is running
 
-/errors/send_error                                          send error to the server
+/errors/send_error                                          Send error to the server
 
-/errors/get_errors                                          get all the active errors
+/errors/get_errors                                          Get all the active errors
 
-/errors/deactivate_error/<error_file_name>                  send info that error has been taken cared of
+/errors/deactivate_error/<error_file_name>                  Send info that error has been taken cared of
 
-/errors/wait_for_error                                      updator that checks if new error occurs
+/errors/wait_for_error                                      Updator that checks if new error occurs
